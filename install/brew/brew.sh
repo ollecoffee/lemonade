@@ -50,12 +50,11 @@ dev=(
   cocoapods
   deno
   fvm
-  node@24                                       # pinned to the LTS line, not whatever node is latest
+  node                                          # latest stable, currently 26
   poetry
   postgresql@18                                 # .zshrc puts its bin on PATH, so a fresh shell has psql
   rust
   xcodegen
-  yarn
 )
 
 infra=(

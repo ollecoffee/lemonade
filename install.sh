@@ -18,7 +18,7 @@ steps=(
   install/git/git.sh
   install/tmux/tmux.sh
   install/vim/neovim.sh
-  install/ghostty/ghostty.sh
+  install/rex/rex.sh
 )
 
 # Keep going on failure, so one already-installed app doesn't stop the links from being made
