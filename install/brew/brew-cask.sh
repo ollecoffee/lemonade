@@ -15,7 +15,7 @@ apps=(
   insomnia                                      # dev (better postman)
   jetbrains-toolbox                             # manages IntelliJ, so no intellij-idea cask
   latest                                        # always use bleeding edg
-  linear-linear
+  linear
   miro                                          # agile
   orbstack
   rex-app                                       # default terminal
